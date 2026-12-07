@@ -1,10 +1,10 @@
 # Axiom Remote
 
-## [Open Axiom Remote](https://joy-baby-becoming-providence.trycloudflare.com)
+## [Open Axiom Remote](https://vintage-recognition-headline-stack.trycloudflare.com)
 
 Bookmark this GitHub repository, rather than the temporary address above. The Mac updates this link automatically when Axiom gets a new tunnel address. Refresh this page if the address changes.
 
-Last address update: **2026-12-07T11:55:07.400Z**
+Last address update: **2026-12-07T12:07:52.076Z**
 
 Sign in with your Axiom owner key, then your Mac credentials. No passwords or access keys are stored in this repository.
 
