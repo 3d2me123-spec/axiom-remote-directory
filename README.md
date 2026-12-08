@@ -1,11 +1,11 @@
 # Axiom Remote
 
-## [Open Axiom Remote](https://think-california-tough-signal.trycloudflare.com)
+## [Open Axiom Remote](https://has-generated-colleagues-foreign.trycloudflare.com)
 
-Bookmark this GitHub repository, rather than the temporary address above. The Mac updates this link automatically when Axiom gets a new tunnel address. Refresh this page if the address changes.
+Use your existing Axiom browser client and owner key to control the Windows PC.
 
-Last address update: **2026-12-07T15:21:44.026Z**
+Bookmark this GitHub repository. The PC updates this link automatically when its temporary HTTPS address changes. Refresh this page if needed.
 
-Sign in with your Axiom owner key, then your Mac credentials. No passwords or access keys are stored in this repository.
+Last address update: **2026-12-08T00:53:43.071Z**
 
-The link is the last address successfully verified by the Mac. A powered-off or offline Mac cannot update it.
+No passwords or access keys are stored in this repository. The PC must be awake, online, and signed in.
