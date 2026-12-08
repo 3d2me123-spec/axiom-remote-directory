@@ -1,11 +1,11 @@
 # Axiom Remote
 
-## [Open Axiom Remote](https://spare-ran-comes-lists.trycloudflare.com)
+## [Open Axiom Remote](https://creating-seafood-resulting-genius.trycloudflare.com)
 
 Use your existing Axiom browser client and owner key to control the Windows PC.
 
 Bookmark this GitHub repository. The PC updates this link when its temporary HTTPS address changes. Refresh this page if needed.
 
-Last address update: **2026-12-08T01:25:16.880Z**
+Last address update: **2026-12-08T01:40:14.315Z**
 
 No passwords or access keys are stored in this repository. The PC must be awake, online, and signed in.
