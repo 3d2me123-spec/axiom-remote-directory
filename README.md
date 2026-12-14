@@ -1,11 +1,11 @@
 # Axiom Remote
 
-## [Open Axiom Remote](https://margin-humans-martha-ing.trycloudflare.com)
+## [Open Axiom Remote](https://singles-louisville-signatures-recruiting.trycloudflare.com)
 
 Use your existing Axiom browser client and owner key to control the Windows PC.
 
 Bookmark this GitHub repository. The PC updates this link when its temporary HTTPS address changes. Refresh this page if needed.
 
-Last address update: **2026-12-14T01:49:08.947Z**
+Last address update: **2026-12-14T12:04:31.272Z**
 
 No passwords or access keys are stored in this repository. The PC must be awake, online, and signed in.
